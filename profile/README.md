@@ -45,7 +45,7 @@ Use Piloterr from your own language with a typed client:
 
 ### Find your scraper
 
-👉 **[Browse all 170 repositories](https://github.com/orgs/piloterr/repositories)** — search for a website name
+👉 **[Browse all 216 repositories](https://github.com/orgs/piloterr/repositories)** — search for a website name
 (e.g. `amazon`, `zillow`, `google`) to find its scraper and copy-paste examples.
 
 ---
