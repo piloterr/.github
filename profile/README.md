@@ -17,7 +17,7 @@ No proxies, headless browsers or HTML parsing to maintain — one API key, `x-ap
 - 🌐 **Proxies & headless browsers included** — no scraping infrastructure to build or maintain.
 - 🛡️ **Anti-bot & CAPTCHAs handled** — anti-bot bypass is built in, so your pipelines keep running.
 - 🧩 **Structured JSON output** — documented fields instead of brittle HTML selectors.
-- 💳 **Pay per successful request** — start with +500 free credits, no credit card required.
+- 💳 **Pay per successful request** — start with +50K free credits, no credit card required.
 - 🔑 **One API key, one header** — the same `x-api-key` for every website.
 - 🧑‍💻 **Copy-paste examples** — Python and TypeScript in each README, 7 more languages in `examples/`.
 
@@ -45,7 +45,7 @@ Use Piloterr from your own language with a typed client:
 
 ### Find your scraper
 
-👉 **[Browse all 415 repositories](https://github.com/orgs/piloterr/repositories)** — search for a website name
+👉 **[Browse all 418 repositories](https://github.com/orgs/piloterr/repositories)** — search for a website name
 (e.g. `amazon`, `zillow`, `google`) to find its scraper and copy-paste examples.
 
 ---
