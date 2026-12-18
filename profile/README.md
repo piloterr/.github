@@ -43,9 +43,16 @@ Use Piloterr from your own language with a typed client:
 | CLI | [`@piloterr/cli`](https://www.npmjs.com/package/@piloterr/cli) | `npm install -g @piloterr/cli` |
 | MCP server | [`@piloterr/mcp`](https://www.npmjs.com/package/@piloterr/mcp) | `npx -y @piloterr/mcp` |
 
+### Run an API over a whole list: Piloterr Dataflow
+
+[**piloterr/dataflow**](https://github.com/piloterr/dataflow) calls one Piloterr endpoint for every row of a CSV,
+a list, a URL or search results, once or on a schedule, and returns the results as a file, an alert or a webhook.
+Included in every plan, at the usual credit cost of the endpoint. Use it from the dashboard, the API or the
+MCP server.
+
 ### Find your scraper
 
-👉 **[Browse all 418 repositories](https://github.com/orgs/piloterr/repositories)** — search for a website name
+👉 **[Browse all 481 repositories](https://github.com/orgs/piloterr/repositories)** — search for a website name
 (e.g. `amazon`, `zillow`, `google`) to find its scraper and copy-paste examples.
 
 ---
